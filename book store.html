@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIKTC Online Bookstore</title>
+    
+    <style>
+        /* CSS3 styles for modern design */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            margin: 0 5px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: #1abc9c;
+        }
+
+        .container {
+            width: 85%;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* CSS3 Box Shadow */
+            border-radius: 8px; /* CSS3 Border Radius */
+        }
+
+        .book-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: space-around;
+        }
+
+        .book-card {
+            background-color: #ecf0f1;
+            border: 1px solid #ddd;
+            padding: 15px;
+            width: 250px;
+            box-sizing: border-box;
+            text-align: center;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /* CSS3 Transition & Transform */
+            border-radius: 5px;
+        }
+
+        .book-card:hover {
+            transform: translateY(-8px); /* CSS3 Transform: Lift effect */
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .book-card h3 {
+            color: #2980b9;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .book-card img {
+            max-width: 100%;
+            height: 200px; /* Fixed height for visual consistency */
+            object-fit: cover; /* Ensures image covers the area */
+            margin-bottom: 15px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        .book-card p {
+            margin: 5px 0;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        .price {
+            font-size: 1.4em;
+            color: #e74c3c;
+            font-weight: bold;
+            display: block;
+            margin: 15px 0;
+        }
+
+        .add-to-cart {
+            background-color: #2ecc71;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            font-size: 1em;
+        }
+
+        .add-to-cart:hover {
+            background-color: #27ae60;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AIKTC Book Mart 📚</h1>
+        <p>Your one-stop shop for all academic and fiction needs!</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Computer</a>
+        <a href="#">Civil</a>
+        <a href="#">Mechanical</a>
+        <a href="#">Electrical</a>
+    </nav>
+
+    <div class="container">
+        <h2>Engineering Books</h2>
+        
+        <div class="book-list">
+            
+            <div class="book-card">
+                <img src="the code.jpg" alt="the code">
+                <h3>The Code of Tomorrow</h3>
+                <p>Author: Alex Data</p>
+                <span class="price">₹ 499.00</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="book-card">
+                <img src="civil.jpg" alt="civil">
+                <h3>Civil Structures Handbook</h3>
+                <p>Author: Prof. B. Sharma</p>
+                <span class="price">₹ 750.50</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="book-card">
+                <img src="electric.jpg" alt="electric">
+                <h3>Electric Circuit Analysis</h3>
+                <p>Author: Dr. E. Jones</p>
+                <span class="price">₹ 620.00</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            
+            <div class="book-card">
+                <img src="mechanical.jpg" alt="mechanical">
+                <h3>Mechanical Design Principles</h3>
+                <p>Author: R. V. Patil</p>
+                <span class="price">₹ 880.00</span>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>AIKTC Book Mart | Powered by Knowledge | &copy; 2025</p>
+    </footer>
+</body>
+</html>
